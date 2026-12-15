@@ -4,9 +4,10 @@ An end-to-end exploratory data analysis (EDA), statistical hypothesis testing, a
 
 ---
 ## 📋 Project Tasks
-راجع الشرح التفصيلي لكل مهمة في [Wiki](https://github.com/AmrWahbaQC/titanic_project/wiki/Tasks-Specifications)
+Explanation for every task --> [Wiki](https://github.com/AmrWahbaQC/titanic_project/wiki/Tasks-Specifications)
 
-ملف الداتا [Titanic Data raw File](data/raw/titanic.csv)
+Raw Data File -->  [Titanic Data raw File](data/raw/titanic.csv)
+
 | Task | Notebook | Issue | Owner |
 | :--- | :--- | :---: | :--- |
 | 1. Data Cleaning & Feature Engineering | [01_data_cleaning.ipynb](notebooks/01_data_cleaning.ipynb) | #1 | `@Rashwan333` |
