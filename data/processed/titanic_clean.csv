@@ -1,4 +1,4 @@
-survived,pclass,sex,age,sibsp,parch,fare,embarked,class,who,adult_male,deck,embark_town,alive,alone,FamilySize,HasCabin,AgeGroup
+survived,pclass,sex,age,sibsp,parch,fare,embarked,class,who,adult_male,deck,embark_town,alive,alone,family_size,has_cabin,age_group
 0,3,male,22.0,1,0,7.25,S,Third,man,True,Unknown,Southampton,no,False,2,0,Adult
 1,1,female,38.0,1,0,71.2833,C,First,woman,False,C,Cherbourg,yes,False,2,1,Adult
 1,3,female,26.0,0,0,7.925,S,Third,woman,False,Unknown,Southampton,yes,True,1,0,Adult
